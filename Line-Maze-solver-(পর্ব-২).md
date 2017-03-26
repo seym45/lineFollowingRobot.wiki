@@ -3,9 +3,9 @@
 1. **looped maze solver** 
 2. **Non lopped maze solver**
 
-![Looped Maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/looped%20maze.jpg)
+![looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/looped%20maze.png)
 **Looped maze**
-![Non looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/non%20looped%20maze.jpg)<br>
+![Non looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/Non%20looped%20maze.png)<br>
 **Non looped maze**
 <br>
 <br>
