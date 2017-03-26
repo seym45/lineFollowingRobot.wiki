@@ -15,7 +15,6 @@
 2. দ্বিতীয় বার bot টি "shortest_path_follow"  করে আবার আগের জায়গায় ফিরে আসবে। ( কোন "death end" এ ঢুকতে পারবে না )
 ![death end](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/death%20end.png)
 (লাল দাগ গুল "death end")
-<br>
 ## mapping
 mapping সম্পন্ন করতে ৩ টা টেকনিক ব্যবহার হয় 
 1. **left hand rule**
