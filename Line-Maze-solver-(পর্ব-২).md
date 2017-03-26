@@ -23,5 +23,5 @@ Mapping সম্পন্ন করতে ৩ টা টেকনিক ব্�
 3. **foreword rule**
 
 
-
+![](https://media.giphy.com/media/l396FvhXOqm20Pogo/giphy.gif)
 
