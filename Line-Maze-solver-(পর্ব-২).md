@@ -6,7 +6,7 @@
 ![looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/looped%20maze.png)
 **Looped maze**
 ![Non looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/Non%20looped%20maze.png)<br>
-<p align="center" >**Non looped maze** </p>
+**Non looped maze**
 <br>
 <br>
 এই পর্বে মূলত "Non looped line maze solver"  নিয়েই কথা বলব... 
