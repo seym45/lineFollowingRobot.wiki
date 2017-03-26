@@ -2,8 +2,16 @@
 এ পর্বে লিখবো **line Maze Solver** নিয়ে। লাইন ফলোয়ার রোবট এর জন্যে Maze দু'ধরণের হতে পারে 
 1. **looped maze solver** 
 2. **Non lopped maze solver**
+<br>
 ![Looped Maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/looped%20maze.jpg)
 **Looped maze**
 ![Non looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/non%20looped%20maze.jpg)<br>
 **Non looped maze**
+এই পর্বে মূলত "Non looped line maze solver"  নিয়েই কথা বলব... <br>
+এ ধরণের Maze solve করতে হলে bot কে দুইবার রান দিতে হয়।
+1. প্রথমে bot কে পুরো পথ একবার ঘুরে অপরপ্রান্তে যাবে, যাকে আমরা বলব **mapping** 
+2. দ্বিতীয় বার bot টি "shortest_path_follow"  করে আবার আগের জায়গায় ফিরে আসবে। ( কোন "death end" এ ঢুকতে পারবে না )
+<img src="https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/death%20end.png" ><br>
+(কোন ধরণের "death end" <i>লাল দাগ</i> না ঢুকে _নীল দাগ_ চিহ্নিত লাইন ফলো করে **end point** এ যেতে হবে )
+
 
