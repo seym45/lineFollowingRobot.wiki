@@ -8,6 +8,7 @@
 ![Non looped maze](https://github.com/seym45/lineFollowingRobot/blob/master/raw%20picture/non%20looped%20maze.jpg)<br>
 **Non looped maze**
 <br>
+<br>
 এই পর্বে মূলত "Non looped line maze solver"  নিয়েই কথা বলব... 
 <br>
 এ ধরণের Maze solve করতে হলে bot কে দুইবার রান দিতে হয়।
